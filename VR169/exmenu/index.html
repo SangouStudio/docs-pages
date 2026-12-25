@@ -470,9 +470,9 @@ body.has-consent footer { padding-bottom: 8rem; }
 <a class="deep" href="#h-7f44ac-2">本体</a>
 <a class="deep" href="#h-184548">フォーカス</a>
 <a class="deep" href="#h-ee51a9">レバー</a>
-<a class="deep" href="#h-ae19c6">ハンドサイン</a>
+<a class="deep" href="#h-ff8402">ジェスチャー</a>
 <a class="deep" href="#h-471ca0">グリッド</a>
-<a class="deep" href="#h-d173df-2">カメラ配置モード</a>
+<a class="deep" href="#h-d77fe5">再配置スケール プリセット</a>
 <a class="deep" href="#h-332ffd-2">VR169 Companion</a>
 <a href="#h-9dc6d8">その他パラメーター</a>
 </div>
@@ -511,7 +511,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 <ul>
 <li>VR169
 <ul>
-<li>On / Off
+<li>Ready On / Off
 </li>
 <li>モデル表示
 </li>
@@ -546,12 +546,16 @@ body.has-consent footer { padding-bottom: 8rem; }
 <li>VR169 Companion
 <ul>
 <li>撮影機能
+<ul>
+<li>シャッター
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li>設定（Settings）
+</ul>
+</li>
+<li>設定（Setting）
 <ul>
 <li>本体
 <ul>
@@ -591,15 +595,15 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 <li>疑似視線制御AF
 <ul>
-<li>手動角度補正（ManComp）
+<li>手動角度補正（Manual Angle）
 </li>
-<li>自動補正（AutoComp）：Off
+<li>自動補正（Auto OFF）
 </li>
-<li>自動補正（AutoComp）：Low
+<li>自動補正（Auto Low）
 </li>
-<li>自動補正（AutoComp）：Mid
+<li>自動補正（Auto Mid）
 </li>
-<li>自動補正（AutoComp）：High
+<li>自動補正（Auto High）
 </li>
 </ul>
 </li>
@@ -629,11 +633,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 </li>
-<li>カメラ配置モード
-<ul>
 <li>再配置スケール プリセット
-</li>
-</ul>
 </li>
 <li>VR169 Companion
 <ul>
@@ -648,10 +648,10 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 <h2 id="h-5c7617">操作</h2>
 <h3 id="h-84cfc1">基本</h3>
-<p>起動</p>
+<p>Ready On / Off</p>
 <p>VR169の起動と終了を制御する。</p>
 <ul>
-<li>VR169_Power
+<li>VR169_Ready
 </li>
 <li>Bool
 <ul>
@@ -673,6 +673,20 @@ body.has-consent footer { padding-bottom: 8rem; }
 <li>0 非表示
 </li>
 <li>1 表示
+</li>
+</ul>
+</li>
+</ul>
+<p>スイッチの明るさ</p>
+<p>スイッチやレバーの発光部分の明るさを設定する。</p>
+<ul>
+<li>VR169_Setting_Emission_Intensity
+</li>
+<li>Float
+<ul>
+<li>0 暗い
+</li>
+<li>1 明るい
 </li>
 </ul>
 </li>
@@ -763,7 +777,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-d173df">カメラ配置モード</h3>
-<p>再配置倍率</p>
+<p>再配置スケール</p>
 <p>カメラ配置モード『再配置』における移動量（倍率）を2段階で切り替える。LowとHighの具体的な倍率は『再配置スケール プリセット』の設定に依存する。</p>
 <ul>
 <li>VR169_RepositionScale
@@ -780,7 +794,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 <h3 id="h-332ffd">VR169 Companion</h3>
 <p>シャッター</p>
 <p>VR169 Companionにシャッターを切らせる。</p>
-<p>＊シャッターだけをExMenuで操作したい場合の為に同名のサブメニューに格納されています。</p>
+<p>＊シャッターだけをExMenuで操作したい場合の為にサブメニュー『撮影機能』に格納されています。</p>
 <ul>
 <li>VR169Com_Shutter
 </li>
@@ -795,7 +809,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 <h2 id="h-4ef0bb">設定</h2>
 <h3 id="h-7f44ac-2">本体</h3>
-<p>カメラユニットの自動非表示</p>
+<p>カメラユニット自動非表示</p>
 <p>一部のカメラ配置モードでカメラユニットを非表示にする。</p>
 <ul>
 <li>VR169_Setting_CameraUnit_AutoHide
@@ -805,20 +819,6 @@ body.has-consent footer { padding-bottom: 8rem; }
 <li>0 無効
 </li>
 <li>1 有効
-</li>
-</ul>
-</li>
-</ul>
-<p>スイッチの明るさ</p>
-<p>スイッチやレバーの発光部分の明るさを設定する。</p>
-<ul>
-<li>VR169_Setting_Emission_Intensity
-</li>
-<li>Float
-<ul>
-<li>0 暗い
-</li>
-<li>1 明るい
 </li>
 </ul>
 </li>
@@ -861,9 +861,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 <ul>
 <li>0 無効
 </li>
-<li>1 有効
-</li>
-<li>2 自動 （レバーを握るとフォーカスピーキングがオンになり、離すとオフになる）
+<li>1 自動 （レバーを握るとフォーカスピーキングがオンになり、離すとオフになる）
 </li>
 </ul>
 </li>
@@ -884,7 +882,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>連動切替 / 手持ち連動一点AF</p>
+<p>カメラ配置モード連動 / 手持ち &gt; 一点AF</p>
 <p>カメラ配置モードが『手持ち』になったときに、自動的にフォーカスモードを『一点AF』に切り替える。</p>
 <ul>
 <li>VR169_Setting_FocusSync_Hand
@@ -933,7 +931,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-ee51a9">レバー</h3>
-<p>割り当て / ズーム、絞り</p>
+<p>選択 / ズーム・絞り</p>
 <p>ズームと絞りをいずれのレバーに割り当てるかを設定する。</p>
 <ul>
 <li>VR169_Setting_LeverSelector_Main
@@ -947,7 +945,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>割り当て/ マニュアルフォーカス</p>
+<p>選択 / マニュアルフォーカス</p>
 <p>フォーカスモードが『マニュアル』のときに、いずれのレバーをマニュアルフォーカスに使用するかを設定する。</p>
 <ul>
 <li>VR169_Setting_LeverSelector_MF
@@ -961,7 +959,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>割り当て / 自撮りカメラ距離</p>
+<p>選択 / 自撮りカメラ距離</p>
 <p>カメラ配置モードが『自撮り』のときに、いずれのレバーをカメラ距離操作に使用するかを設定する。</p>
 <ul>
 <li>VR169_Setting_LeverSelector_SelfieDistance
@@ -1015,17 +1013,17 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h3 id="h-ae19c6">ハンドサイン</h3>
-<p>スイッチ用ジェスチャー設定</p>
+<h3 id="h-ff8402">ジェスチャー</h3>
+<p>スイッチ</p>
 <p>フリーハンドにおいて、スイッチを起動する方式とジェスチャーを設定する。</p>
 <ul>
 <li>VR169_Setting_FreeHand_Mode
 </li>
 <li>Int
 <ul>
-<li>2 ハンドオープン（HandOpen）
+<li>2 ハンドオープン（Open）
 </li>
-<li>3 フィンガーポイント（FingerPoint）
+<li>3 フィンガーポイント（Finger Point）
 </li>
 <li>4 ビクトリー（Victory）
 </li>
@@ -1038,7 +1036,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>カメラハンド操作モード設定</p>
+<p>シャッター</p>
 <p>カメラハンドにおいてシャッター操作やAF駆動を行う際の方式（モード）を設定する。</p>
 <ul>
 <li>VR169_Setting_CamHand_Mode
@@ -1051,15 +1049,15 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 <li>2 クイックモード
 </li>
-<li>3 グリップモード
+<li>3 グリップモード（ExMenuの表示は『Safety』）
 </li>
 <li>100 ダイレクトモード（開発中）
 </li>
 </ul>
 </li>
 </ul>
-<p>カメラハンドフォーカス操作設定</p>
-<p>カメラハンド操作モード設定で指定されたジェスチャーによるフォーカスロック（FL）の挙動を設定する。</p>
+<p>フォーカスロック</p>
+<p>『シャッター』の設定で指定されたジェスチャーによるフォーカスロック（FL）の挙動を設定する。</p>
 <ul>
 <li>VR169_Setting_CamHand_FocusLockMode
 </li>
@@ -1075,7 +1073,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-471ca0">グリッド</h3>
-<p>操作の『グリッド』で切り替える対象を設定する。『カスタム』は付属のカスタムグリッド、『通常』はVirtualLens2の標準グリッドを切り替える。</p>
+<p>スイッチ操作の『グリッド』で切り替える対象を設定する。『カスタム』は付属のカスタムグリッド、『通常』はVirtualLens2の標準グリッドを切り替える。</p>
 <ul>
 <li>VR169_Setting_GridMode
 </li>
@@ -1088,21 +1086,20 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h3 id="h-d173df-2">カメラ配置モード</h3>
-<p>再配置スケール プリセット</p>
+<h3 id="h-d77fe5">再配置スケール プリセット</h3>
 <p>カメラ配置モード『再配置』における、Low / Highの倍率の組み合わせ（モード）を設定する。</p>
 <ul>
 <li>VR169_Setting_RepositionScale_Mode
 </li>
 <li>Int
 <ul>
-<li>1 モード1（Low：1x、High：10x）
+<li>0 モード1（Low：1x、High：10x）
 </li>
-<li>2 モード2（Low：1x、High：30x）
+<li>1 モード2（Low：1x、High：30x）
 </li>
-<li>3 モード3（Low：3x、High：10x）
+<li>2 モード3（Low：3x、High：10x）
 </li>
-<li>4 モード4（Low：3x、High：30x）
+<li>3 モード4（Low：3x、High：30x）
 </li>
 </ul>
 </li>
@@ -1111,7 +1108,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 <p>連携起動</p>
 <p>VR169 Companionによるカメラ連携自動起動の有効と無効を切り替えます。</p>
 <ul>
-<li>VR169Com_Link
+<li>VR169Com_AutoActive
 </li>
 <li>Bool
 <ul>
@@ -1211,9 +1208,9 @@ body.has-consent footer { padding-bottom: 8rem; }
 <a class="deep" href="#h-7f44ac-2">本体</a>
 <a class="deep" href="#h-184548">フォーカス</a>
 <a class="deep" href="#h-ee51a9">レバー</a>
-<a class="deep" href="#h-ae19c6">ハンドサイン</a>
+<a class="deep" href="#h-ff8402">ジェスチャー</a>
 <a class="deep" href="#h-471ca0">グリッド</a>
-<a class="deep" href="#h-d173df-2">カメラ配置モード</a>
+<a class="deep" href="#h-d77fe5">再配置スケール プリセット</a>
 <a class="deep" href="#h-332ffd-2">VR169 Companion</a>
 <a href="#h-9dc6d8">その他パラメーター</a>
 </div>

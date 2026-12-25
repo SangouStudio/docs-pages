@@ -460,19 +460,19 @@ body.has-consent footer { padding-bottom: 8rem; }
 </nav>
 <div class="inner">
 <a href="#h-a8242a">Menu map</a>
-<a href="#h-2f483d">Operation</a>
+<a href="#h-af2c5c">Control</a>
 <a class="deep" href="#h-a6bbda">Basic</a>
 <a class="deep" href="#h-f54682">Body</a>
-<a class="deep" href="#h-f31112">Focus point</a>
+<a class="deep" href="#h-3c46e8">Focus Point</a>
 <a class="deep" href="#h-75fec3">Camera placement mode</a>
 <a class="deep" href="#h-332ffd">VR169 Companion</a>
-<a href="#h-a5ab6e">Settings</a>
+<a href="#h-ff4f75">Setting</a>
 <a class="deep" href="#h-f54682-2">Body</a>
 <a class="deep" href="#h-b9a93c">Focus</a>
-<a class="deep" href="#h-19d456">Levers</a>
-<a class="deep" href="#h-7ec424">Hand signs</a>
+<a class="deep" href="#h-b9d893">Lever</a>
+<a class="deep" href="#h-145da6">Gesture</a>
 <a class="deep" href="#h-a1961e">Grid</a>
-<a class="deep" href="#h-75fec3-2">Camera placement mode</a>
+<a class="deep" href="#h-f63dad">Reposition Scale</a>
 <a class="deep" href="#h-332ffd-2">VR169 Companion</a>
 <a href="#h-fc7c1f">Other parameters</a>
 </div>
@@ -511,31 +511,31 @@ body.has-consent footer { padding-bottom: 8rem; }
 <ul>
 <li>VR169
 <ul>
-<li>On / Off
+<li>Ready On / Off
 </li>
-<li>Model display
+<li>Model Visible
 </li>
-<li>Emission brightness
+<li>Switch Emission
 </li>
-<li>Operation
+<li>Control
 <ul>
-<li>Deploy levers
+<li>Lever Open
 </li>
-<li>Revolving
+<li>Display Revolving
 </li>
-<li>Focus point
+<li>Focus Point
 <ul>
-<li>Focus lock
+<li>Focus Lock
 </li>
-<li>Pseudo gaze-controlled AF
+<li>Face Aim AF
 </li>
-<li>Reset
+<li>Center Reset
 </li>
-<li>Center lock
+<li>Center Lock
 </li>
 </ul>
 </li>
-<li>Reposition scale
+<li>Reposition Scale
 <ul>
 <li>Low
 </li>
@@ -545,29 +545,33 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 <li>VR169 Companion
 <ul>
-<li>Shutter function
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>Settings
-<ul>
-<li>Body
-<ul>
-<li>Auto-hide the camera unit
-</li>
-<li>Auto-deploy the levers
-</li>
-<li>Automatic revolving
-</li>
-</ul>
-</li>
-<li>Gestures
+<li>Shooting
 <ul>
 <li>Shutter
 </li>
-<li>Focus lock
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Setting
+<ul>
+<li>Body
+<ul>
+<li>CamUnit AutoHide
+</li>
+<li>AutoLeverAction
+</li>
+<li>AutoDisplayRevolving
+</li>
+</ul>
+</li>
+<li>Gesture
+<ul>
+<li>Shutter
+</li>
+<li>FocusLock
 </li>
 <li>Switch
 </li>
@@ -575,45 +579,45 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 <li>Focus
 <ul>
-<li>Peaking
+<li>FocusPeaking
 <ul>
-<li>Linked to aperture
+<li>Aperture
 </li>
-<li>Linked to MF
+<li>Manual Focus
 </li>
 </ul>
 </li>
-<li>Linked to camera placement mode
+<li>Focus Sync
 <ul>
 <li>Hand &gt; Point AF
 </li>
 </ul>
 </li>
-<li>Pseudo gaze-controlled AF
+<li>Face Aim AF
 <ul>
-<li>Manual angle compensation (ManComp)
+<li>Manual Angle
 </li>
-<li>Automatic compensation (AutoComp): Off
+<li>Auto OFF
 </li>
-<li>Automatic compensation (AutoComp): Low
+<li>Auto Low
 </li>
-<li>Automatic compensation (AutoComp): Mid
+<li>Auto Mid
 </li>
-<li>Automatic compensation (AutoComp): High
+<li>Auto High
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li>Levers
+<li>Lever
 <ul>
-<li>Assignment
+<li>Selector
 <ul>
-<li>Zoom and aperture
+<li>Zoom, Aperture
 </li>
-<li>Manual focus
+<li>Manual Focus
 </li>
-<li>Selfie camera distance
+<li>Selfie Distance
 </li>
 </ul>
 </li>
@@ -629,15 +633,11 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 </li>
-<li>Camera placement mode
-<ul>
-<li>Reposition ratio mode
-</li>
-</ul>
+<li>Reposition Scale
 </li>
 <li>VR169 Companion
 <ul>
-<li>Linked start
+<li>Auto Active
 </li>
 </ul>
 </li>
@@ -646,12 +646,12 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h2 id="h-2f483d">Operation</h2>
+<h2 id="h-af2c5c">Control</h2>
 <h3 id="h-a6bbda">Basic</h3>
-<p>Power</p>
+<p>Ready On / Off</p>
 <p>Controls starting and stopping VR169.</p>
 <ul>
-<li>VR169_Power
+<li>VR169_Ready
 </li>
 <li>Bool
 <ul>
@@ -663,7 +663,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-f54682">Body</h3>
-<p>Model display</p>
+<p>Model Visible</p>
 <p>Controls whether the VR169 3D model is shown or hidden.</p>
 <ul>
 <li>VR169_ModelVisible
@@ -677,7 +677,21 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Interface deployment</p>
+<p>Switch Emission</p>
+<p>Sets the brightness of the glowing parts of the switches and levers.</p>
+<ul>
+<li>VR169_Setting_Emission_Intensity
+</li>
+<li>Float
+<ul>
+<li>0 dark
+</li>
+<li>1 bright
+</li>
+</ul>
+</li>
+</ul>
+<p>Lever Open</p>
 <p>Forcibly deploys or stows the operating UI, such as the levers.</p>
 <ul>
 <li>VR169_Wakeup
@@ -691,7 +705,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Revolving</p>
+<p>Display Revolving</p>
 <p>Rotates the monitor, controlling the screen orientation (landscape / portrait).</p>
 <ul>
 <li>VR169_Revolving
@@ -705,8 +719,8 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h3 id="h-f31112">Focus point</h3>
-<p>Focus lock</p>
+<h3 id="h-3c46e8">Focus Point</h3>
+<p>Focus Lock</p>
 <p>Fixes the focus distance at its current position.</p>
 <ul>
 <li>VR169_FocusLock
@@ -720,7 +734,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Pseudo gaze-controlled AF</p>
+<p>Face Aim AF</p>
 <p>Controls whether &quot;pseudo gaze-controlled AF&quot;, which makes the focus point follow the direction of your head, is enabled.</p>
 <ul>
 <li>VR169_FaceAim
@@ -734,7 +748,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Center reset</p>
+<p>Center Reset</p>
 <p>Returns the focus point to the centre of the screen immediately.</p>
 <ul>
 <li>VR169_FocusPoint_CenterReset
@@ -748,8 +762,8 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Center lock</p>
-<p>Fixes the focus point at the centre of the screen. Center lock takes precedence over pseudo gaze-controlled AF.</p>
+<p>Center Lock</p>
+<p>Fixes the focus point at the centre of the screen. Center Lock takes precedence over pseudo gaze-controlled AF.</p>
 <ul>
 <li>VR169_FocusPoint_CenterLock
 </li>
@@ -763,8 +777,8 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-75fec3">Camera placement mode</h3>
-<p>Reposition ratio</p>
-<p>Switches the amount of movement (the ratio) in the &quot;Reposition&quot; camera placement mode between two steps. The actual ratios for Low and High depend on the reposition ratio mode setting.</p>
+<p>Reposition Scale</p>
+<p>Switches the amount of movement (the ratio) in the &quot;Reposition&quot; camera placement mode between two steps. The actual ratios for Low and High depend on &quot;Reposition Scale&quot; under &quot;Setting&quot;.</p>
 <ul>
 <li>VR169_RepositionScale
 </li>
@@ -780,7 +794,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 <h3 id="h-332ffd">VR169 Companion</h3>
 <p>Shutter</p>
 <p>Makes VR169 Companion release the shutter.</p>
-<p>\* It is kept in a submenu of the same name, for when you want to operate only the shutter from the ExMenu.</p>
+<p>\* It is kept in the &quot;Shooting&quot; submenu, for when you want to operate only the shutter from the ExMenu.</p>
 <ul>
 <li>VR169Com_Shutter
 </li>
@@ -793,9 +807,9 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h2 id="h-a5ab6e">Settings</h2>
+<h2 id="h-ff4f75">Setting</h2>
 <h3 id="h-f54682-2">Body</h3>
-<p>Auto-hide the camera unit</p>
+<p>CamUnit AutoHide</p>
 <p>Hides the camera unit in some camera placement modes.</p>
 <ul>
 <li>VR169_Setting_CameraUnit_AutoHide
@@ -809,21 +823,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Emission brightness</p>
-<p>Sets the brightness of the glowing parts of the switches and levers.</p>
-<ul>
-<li>VR169_Setting_Emission_Intensity
-</li>
-<li>Float
-<ul>
-<li>0 dark
-</li>
-<li>1 bright
-</li>
-</ul>
-</li>
-</ul>
-<p>Auto-deploy the levers</p>
+<p>AutoLeverAction</p>
 <p>Sets whether the operating UI, such as the levers, is deployed (shown) automatically when your free hand is near the camera and you are looking at the camera.</p>
 <ul>
 <li>VR169_Setting_Wakeup_AutoMode
@@ -837,7 +837,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Automatic revolving</p>
+<p>AutoDisplayRevolving</p>
 <p>Sets whether the monitor rotates automatically (revolving) in step with the camera's auto-levelling function.</p>
 <ul>
 <li>VR169_Setting_Revolving_AutoMode
@@ -852,7 +852,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-b9a93c">Focus</h3>
-<p>Peaking / linked to aperture</p>
+<p>FocusPeaking / Aperture</p>
 <p>Sets how focus peaking behaves when either lever mode is aperture.</p>
 <ul>
 <li>VR169_Setting_FocusPeaking_Aperture
@@ -861,15 +861,13 @@ body.has-consent footer { padding-bottom: 8rem; }
 <ul>
 <li>0 disabled
 </li>
-<li>1 enabled
-</li>
-<li>2 automatic (focus peaking turns on when you grip the lever and off when you let go)
+<li>1 automatic (focus peaking turns on when you grip the lever and off when you let go)
 </li>
 </ul>
 </li>
 </ul>
-<p>Peaking / linked to MF</p>
-<p>Sets how focus peaking behaves when either lever mode is manual focus. This setting takes precedence over &quot;focus peaking linked to aperture&quot;.</p>
+<p>FocusPeaking / Manual Focus</p>
+<p>Sets how focus peaking behaves when either lever mode is manual focus. This setting takes precedence over &quot;FocusPeaking / Aperture&quot;.</p>
 <ul>
 <li>VR169_Setting_FocusPeaking_MF
 </li>
@@ -884,7 +882,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Linked switching / Point AF linked to Hand</p>
+<p>Focus Sync / Hand &gt; Point AF</p>
 <p>Switches the focus mode to &quot;Point AF&quot; automatically when the camera placement mode becomes &quot;Hand&quot;.</p>
 <ul>
 <li>VR169_Setting_FocusSync_Hand
@@ -898,7 +896,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Pseudo gaze-controlled AF / automatic compensation</p>
+<p>Face Aim AF / Auto OFF, Low, Mid, High</p>
 <p>Enables automatic angle compensation for pseudo gaze-controlled AF and sets how much it compensates.</p>
 <ul>
 <li>VR169_Setting_FaceAim_AutoStrength
@@ -916,7 +914,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Pseudo gaze-controlled AF / manual angle compensation</p>
+<p>Face Aim AF / Manual Angle</p>
 <p>Applies a manual angle offset to the target position of pseudo gaze AF.</p>
 <ul>
 <li>VR169_Setting_FaceAim_ManualAngle
@@ -932,8 +930,8 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h3 id="h-19d456">Levers</h3>
-<p>Assignment / zoom and aperture</p>
+<h3 id="h-b9d893">Lever</h3>
+<p>Selector / Zoom, Aperture</p>
 <p>Sets which lever zoom and aperture are assigned to.</p>
 <ul>
 <li>VR169_Setting_LeverSelector_Main
@@ -947,7 +945,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Assignment / manual focus</p>
+<p>Selector / Manual Focus</p>
 <p>Sets which lever is used for manual focus when the focus mode is &quot;Manual&quot;.</p>
 <ul>
 <li>VR169_Setting_LeverSelector_MF
@@ -961,7 +959,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Assignment / selfie camera distance</p>
+<p>Selector / Selfie Distance</p>
 <p>Sets which lever is used to control the camera distance when the camera placement mode is &quot;Selfie&quot;.</p>
 <ul>
 <li>VR169_Setting_LeverSelector_SelfieDistance
@@ -975,7 +973,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>QuickCall / lever 1</p>
+<p>QuickCall / Lever 1</p>
 <p>Sets the QuickCall that is called when you pull the VR controller trigger while gripping lever 1. To use this you must first configure it in VirtualLens2. In the VirtualLens2 &quot;QuickCall&quot; settings list, the top entry is QuickCall 1 and the one below it is QuickCall 2.</p>
 <ul>
 <li>VR169_Setting_Lever01_QuickCall
@@ -995,7 +993,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>QuickCall / lever 2</p>
+<p>QuickCall / Lever 2</p>
 <p>Sets the QuickCall that is called when you pull the VR controller trigger while gripping lever 2. To use this you must first configure it in VirtualLens2. In the VirtualLens2 &quot;QuickCall&quot; settings list, the top entry is QuickCall 1 and the one below it is QuickCall 2.</p>
 <ul>
 <li>VR169_Setting_Lever02_QuickCall
@@ -1015,17 +1013,17 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h3 id="h-7ec424">Hand signs</h3>
-<p>Switch gesture</p>
+<h3 id="h-145da6">Gesture</h3>
+<p>Switch</p>
 <p>Sets the method and gesture used on the free hand to activate a switch.</p>
 <ul>
 <li>VR169_Setting_FreeHand_Mode
 </li>
 <li>Int
 <ul>
-<li>2 HandOpen
+<li>2 Open
 </li>
-<li>3 FingerPoint
+<li>3 Finger Point
 </li>
 <li>4 Victory
 </li>
@@ -1038,7 +1036,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<p>Camera hand operation mode</p>
+<p>Shutter</p>
 <p>Sets the method (mode) used on the camera hand for the shutter operation and AF drive.</p>
 <ul>
 <li>VR169_Setting_CamHand_Mode
@@ -1051,15 +1049,15 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 <li>2 quick mode
 </li>
-<li>3 grip mode
+<li>3 grip mode (shown as &quot;Safety&quot; in the ExMenu)
 </li>
 <li>100 direct mode (in development)
 </li>
 </ul>
 </li>
 </ul>
-<p>Camera hand focus operation</p>
-<p>Sets how focus lock (FL) behaves with the gesture specified in the camera hand operation mode.</p>
+<p>FocusLock</p>
+<p>Sets how focus lock (FL) behaves with the gesture specified in the &quot;Shutter&quot; setting.</p>
 <ul>
 <li>VR169_Setting_CamHand_FocusLockMode
 </li>
@@ -1075,7 +1073,7 @@ body.has-consent footer { padding-bottom: 8rem; }
 </li>
 </ul>
 <h3 id="h-a1961e">Grid</h3>
-<p>Sets which grid the Operation &quot;Grid&quot; control switches. &quot;Custom&quot; switches the bundled custom grids; &quot;Normal&quot; switches the standard VirtualLens2 grids.</p>
+<p>Sets which grid the &quot;Grid&quot; switch operation controls. &quot;Custom&quot; switches the bundled custom grids; &quot;Normal&quot; switches the standard VirtualLens2 grids.</p>
 <ul>
 <li>VR169_Setting_GridMode
 </li>
@@ -1088,30 +1086,29 @@ body.has-consent footer { padding-bottom: 8rem; }
 </ul>
 </li>
 </ul>
-<h3 id="h-75fec3-2">Camera placement mode</h3>
-<p>Reposition ratio mode</p>
+<h3 id="h-f63dad">Reposition Scale</h3>
 <p>Sets the combination (mode) of Low and High ratios used in the &quot;Reposition&quot; camera placement mode.</p>
 <ul>
 <li>VR169_Setting_RepositionScale_Mode
 </li>
 <li>Int
 <ul>
-<li>1 mode 1 (Low: 1x, High: 10x)
+<li>0 mode 1 (Low: 1x, High: 10x)
 </li>
-<li>2 mode 2 (Low: 1x, High: 30x)
+<li>1 mode 2 (Low: 1x, High: 30x)
 </li>
-<li>3 mode 3 (Low: 3x, High: 10x)
+<li>2 mode 3 (Low: 3x, High: 10x)
 </li>
-<li>4 mode 4 (Low: 3x, High: 30x)
+<li>3 mode 4 (Low: 3x, High: 30x)
 </li>
 </ul>
 </li>
 </ul>
 <h3 id="h-332ffd-2">VR169 Companion</h3>
-<p>Linked start</p>
+<p>Auto Active</p>
 <p>Switches the automatic camera-linked start by VR169 Companion on and off.</p>
 <ul>
-<li>VR169Com_Link
+<li>VR169Com_AutoActive
 </li>
 <li>Bool
 <ul>
@@ -1201,19 +1198,19 @@ body.has-consent footer { padding-bottom: 8rem; }
 <aside class="toc-right">
 <div class="inner">
 <a href="#h-a8242a">Menu map</a>
-<a href="#h-2f483d">Operation</a>
+<a href="#h-af2c5c">Control</a>
 <a class="deep" href="#h-a6bbda">Basic</a>
 <a class="deep" href="#h-f54682">Body</a>
-<a class="deep" href="#h-f31112">Focus point</a>
+<a class="deep" href="#h-3c46e8">Focus Point</a>
 <a class="deep" href="#h-75fec3">Camera placement mode</a>
 <a class="deep" href="#h-332ffd">VR169 Companion</a>
-<a href="#h-a5ab6e">Settings</a>
+<a href="#h-ff4f75">Setting</a>
 <a class="deep" href="#h-f54682-2">Body</a>
 <a class="deep" href="#h-b9a93c">Focus</a>
-<a class="deep" href="#h-19d456">Levers</a>
-<a class="deep" href="#h-7ec424">Hand signs</a>
+<a class="deep" href="#h-b9d893">Lever</a>
+<a class="deep" href="#h-145da6">Gesture</a>
 <a class="deep" href="#h-a1961e">Grid</a>
-<a class="deep" href="#h-75fec3-2">Camera placement mode</a>
+<a class="deep" href="#h-f63dad">Reposition Scale</a>
 <a class="deep" href="#h-332ffd-2">VR169 Companion</a>
 <a href="#h-fc7c1f">Other parameters</a>
 </div>
